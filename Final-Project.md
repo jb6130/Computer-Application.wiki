@@ -5,7 +5,7 @@
 
 ### BRA Sports Goods offers the best quality of sportive goods, working with the 10 most famous brands on the market. One of the unique companies that provide high-level professional sportive goods. The company was founded in 2002 and had its original store located in Kansas City. During the past years, we have been increasing our customers and profits.
 ### Based on survey researches our company is able to offer the best quality of service inside the sports area in Missouri state.
-Situation analysis -Joao Vitor Bonanoni
+## Situation analysis -Joao Vitor Bonanoni
 
 ## Location
 ### 10 physical stores in the Missouri state, around colleges and universities. These locations give us an opportunity to attract students, faculty, and their families to our business. After some researches, it was discovered that more than 60% of our customers are student-athletes.
@@ -61,7 +61,7 @@ ______________________________________________________________________________
 ### The business start-up will cost $50,000. Our business is in the small market of the midwest but with the funding and business objectives set up the company can triple in profits and size in just 5 years.
 
 ### Profits - Grant Arnett
-Our store is based on the everyday consumer. We are in the business of supply and demand so as the demand for our products increases the supply and profit will increase. 
+### Our store is based on the everyday consumer. We are in the business of supply and demand so as the demand for our products increases the supply and profit will increase. 
 
 ## Business expectations - Grant Arnett
 ### Our expectations as a company are to keep expanding throughout the country. Also, our business is now online which is more consumer-friendly during these pandemic times. This has increased revenue for us and if the company keeps on this track we will be worldwide.
@@ -70,9 +70,9 @@ ______________________________________________________________________________
 ## Marketing - Kainan Dos Santos
 
 ### First of all, We will use Social Media such as Instagram, Facebook, and Twitter to attract the most number of people to our store and consequently bring new clients. 
-Also Through our Social media, we will direct people to our Online store.
-We will use Advertisements in the colleges around the stores, we will do it from small colleges to big universities.
-         -  and then we will put Flyers in colleges and sports events.  
+### Also Through our Social media, we will direct people to our Online store.
+### We will use Advertisements in the colleges around the stores, we will do it from small colleges to big universities.
+       ###   -  and then we will put Flyers in colleges and sports events.  
 ## Objectives- Kainan Dos Santos
 
 ## Profit 
