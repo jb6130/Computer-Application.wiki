@@ -77,10 +77,10 @@ ______________________________________________________________________________
 
 ## Profit 
 ### We have to Increase the profit by a minimum of 15% percent in the first semester of 2021.
-Brand awareness
-Grow the number of walk-in clients and the number of online visits. To get this we need to focus on marketing, increasing the number of followers in our Social Media and advertisement.
-Improve our delivery system 
-Have a faster and easier way to deliver online products. In our opinion, it is a big detail to keep our clients satisfied 
+### Brand awareness
+### Grow the number of walk-in clients and the number of online visits. To get this we need to focus on marketing, increasing the number of followers in our Social Media and advertisement.
+### Improve our delivery system 
+### Have a faster and easier way to deliver online products. In our opinion, it is a big detail to keep our clients satisfied 
 
 
 ## Future- Kainan Dos Santos
