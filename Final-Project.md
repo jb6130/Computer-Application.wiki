@@ -71,8 +71,8 @@ ______________________________________________________________________________
 
 ### First of all, We will use Social Media such as Instagram, Facebook, and Twitter to attract the most number of people to our store and consequently bring new clients. 
 ### Also Through our Social media, we will direct people to our Online store.
-### We will use Advertisements in the colleges around the stores, we will do it from small colleges to big universities.
-       ###   -  and then we will put Flyers in colleges and sports events.  
+### We will use Advertisements in the colleges around the stores, we will do it from small colleges to big universities and then we will put Flyers in colleges and sports events. 
+ 
 ## Objectives- Kainan Dos Santos
 
 ## Profit 
@@ -86,8 +86,8 @@ Have a faster and easier way to deliver online products. In our opinion, it is a
 ## Future- Kainan Dos Santos
 
 ### The first goals is Become the biggest sportive franchise in the midwest. 
-Become a sponsor of 5 big universities in the USA.
-Expand our company worldwide with our online store
+### Become a sponsor of 5 big universities in the USA.
+### Expand our company worldwide with our online store
 
 
 
